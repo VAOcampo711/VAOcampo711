@@ -1,41 +1,47 @@
 # 👋 Hi, I’m Vince Ocampo
 
-💻 **Software Developer** | 🌐 **Full-Stack & Automation Testing** | 📊 **Data Enthusiast**
+💻 **Software Developer** | 🌐 **Full-Stack Development** | 🧪 **Test Automation**
 
 ---
 
 ## 🚀 About Me
 
-* Currently a **Software Configuration Developer** at **Foster Moore**
-* **Computer Science & Statistics** graduate
-* Experienced in **Java, Groovy, React, MongoDB** and **modern web frameworks**
-* Skilled in **automation testing** with **Cucumber, Gherkin and unit testing**
-* Love working in **Agile environments** and contributing across planning, development and releases
-* Some **data analysis** experience (**R, SAS, Excel**)
+* **Software Configuration Developer** at **Foster Moore**, working on government registry platforms
+* Part of the team that built a national registry on a new platform through to go-live, now supporting it in production
+* Work across the full delivery lifecycle: building features, platform upgrades, monthly releases and production support
+* Experienced in **Java, Groovy, MongoDB, React** and **TypeScript**
+* Skilled in **test automation** with **Cucumber, Gherkin and unit testing**
+* **Computer Science & Statistics** graduate from the University of Auckland
+
+---
+
+## 🔨 What I’m Building
+
+* An **interactive resume site** with **React, TypeScript and Vite**, backed by automated tests and a CI/CD pipeline that blocks merges until tests pass
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages & Frameworks**
+**Back-End**
 
-Java · Groovy · Python · JavaScript · TypeScript · React · Gatsby · Tailwind · Sass · HTML · CSS
+Java · Groovy · Spring Boot · Python · Node.js
+
+**Front-End**
+
+React · TypeScript · JavaScript · HTML · CSS · Tailwind · Sass
 
 **Databases**
 
-MongoDB · SQL · NoSQL · GraphQL · Firestore
+MongoDB · SQL · GraphQL · Firestore
 
-**Testing & Automation**
+**Testing & CI/CD**
 
-Cucumber · Gherkin · Unit Testing (Python, Node.js)
+Cucumber · Gherkin · Unit Testing · Jenkins · GitHub Actions
 
 **Tools**
 
-Git · GitHub · GitLab · Bitbucket · Jira
-
-**Data Analysis**
-
-R · SAS · Excel
+Git · GitHub · GitLab · Bitbucket · Jira · Docker · Claude Code
 
 ---
 
