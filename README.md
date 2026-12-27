@@ -6,7 +6,7 @@
 
 ## 🚀 About Me
 
-* **Software Configuration Developer** at **Foster Moore**, working on government registry platforms
+* **Software Developer** at **Foster Moore**, working on government registry platforms
 * Part of the team that built a national registry on a new platform through to go-live, now supporting it in production
 * Work across the full delivery lifecycle: building features, platform upgrades, monthly releases and production support
 * Experienced in **Java, Groovy, MongoDB, React** and **TypeScript**
@@ -33,7 +33,7 @@ React · TypeScript · JavaScript · HTML · CSS · Tailwind · Sass
 
 **Databases**
 
-MongoDB · SQL · GraphQL · Firestore
+MongoDB · PostgreSQL · Oracle · SQL · GraphQL · Firestore
 
 **Testing & CI/CD**
 
